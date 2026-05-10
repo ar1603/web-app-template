@@ -1,0 +1,17 @@
+{
+  "Title_1": "Mock",
+  "Title_2": "Project",
+  "LandingPage": {
+    "heroText": "Welcome to MockProject",
+    "subHeroText": "Boilerplate description text goes here.",
+    "searchPlaceholder": "Search..."
+  },
+  "Footer": {
+    "copyrightText": "© {{year}} mockproject.com | All rights reserved"
+  },
+  "NavigationBar": {
+    "Home": "Home",
+    "About": "About",
+    "Contact": "Contact"
+  }
+}
